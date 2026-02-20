@@ -1,0 +1,10 @@
+Epoch 1/2, Loss: 0.3754, Accuracy: 84.78%
+              precision    recall  f1-score   support
+
+      NORMAL       0.88      0.68      0.77       234
+   PNEUMONIA       0.83      0.95      0.89       390
+
+    accuracy                           0.85       624
+   macro avg       0.86      0.81      0.83       624
+weighted avg       0.85      0.85      0.84       624
+
